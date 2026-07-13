@@ -27,4 +27,4 @@ Original projects applying CS + finance together — expense tracking, stock por
 - **[expense-tracker-python](https://github.com/vibhavaggarwal10/expense-tracker-python)** — Personal expense tracker with SQLite, categorized reporting, and search
 - **[stock-portfolio-tracker](https://github.com/vibhavaggarwal10/stock-portfolio-tracker)** — Portfolio P/L tracker built with Python and SQLite, using AI-assisted development
 - **[ai-resume-analyzer](https://github.com/vibhavaggarwal10/ai-resume-analyzer)** — Resume analyzer with ATS scoring, built with AI-assisted development
-- - **[finance-dashboard](https://github.com/vibhavaggarwal10/finance-dashboard)** — Flagship finance dashboard with Streamlit, tracking income, expenses, investments, and budget goals
+- **[finance-dashboard](https://github.com/vibhavaggarwal10/finance-dashboard)** — Flagship finance dashboard with Streamlit, tracking income, expenses, investments, and budget goals
