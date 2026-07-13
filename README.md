@@ -24,5 +24,5 @@ Original projects applying CS + finance together — expense tracking, stock por
 - [LinkedIn](https://www.linkedin.com/in/vibhav-aggarwal-b4ab98380/)
 
 ### Featured Projects
-- **[expense-tracker-python](link)** — Personal expense tracker with SQLite, categorized reporting, and search
+- **[expense-tracker-python](https://github.com/vibhavaggarwal10/expense-tracker-python)** — Personal expense tracker with SQLite, categorized reporting, and search
 - **[stock-portfolio-tracker](link)** — Portfolio P/L tracker, built with AI-assisted development
