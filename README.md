@@ -10,6 +10,7 @@ Fintech and quant-adjacent paths — combining a CS foundation with genuine fina
 - Financial Markets — Yale University (Prof. Robert Shiller)
 - IBM SQL
 - Vibe Coding Essentials – Build Apps with AI (Cursor, GitHub Copilot, Claude Code, MCP)
+- Google Business Intelligence Professional Certificate — Google (Coursera) 
 
 ## 🛠️ Technical Skills
 Python · SQL · Data Structures & Algorithms · Web Scraping · REST APIs · JSON/XML · SQLite · AI-Assisted Development
